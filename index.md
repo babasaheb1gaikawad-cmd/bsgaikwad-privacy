@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Last updated: 30 November 2026
+Last updated: 27 December 2026
 
 This Privacy Policy applies to the education apps published by B S Gaikwad on Google Play ("the apps", "we", "us").
 
@@ -22,7 +22,7 @@ The apps are intended for students and do not knowingly collect personal data fr
 
 ## Data security and retention
 
-Because no personal data is sent to or stored on our servers, we do not retain or share any personal data. Uninstalling an app removes all data stored locally on your device.
+Because no personal data is sent to or stored on our servers, we do not retain or share any personal data. Uninstalling an app or clearing its data removes all data stored locally on your device.
 
 ## Changes to this policy
 
@@ -30,4 +30,7 @@ We may update this policy from time to time. Changes will be posted on this page
 
 ## Contact
 
-If you have questions, please contact us through the developer contact details shown on our Google Play listing.
+Developer: B S Gaikwad (Babasaheb Sitaram Gaikwad)
+Email: babasaheb1.gaikawad@gmail.com
+
+If you have questions about this policy, please email us or use the developer contact details shown on our Google Play listing.
